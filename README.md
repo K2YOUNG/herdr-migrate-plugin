@@ -31,6 +31,10 @@ You also need the **Herdr app** (it brings `hc`): on Windows run
 `powershell -c "irm https://releases.herdr.dev/app/install.ps1 | iex"`, then open it once.
 Python 3.8+ and Git for Windows are expected (Claude Code on Windows uses Git Bash).
 
+**All my plugins in one install:** `claude plugin marketplace add K2YOUNG/k2young-skills` and then `claude plugin install all@k2young`. One update keeps them all current ([K2YOUNG/k2young-skills](https://github.com/K2YOUNG/k2young-skills)).
+
+제 플러그인 전체를 한 번에 설치하려면 [K2YOUNG/k2young-skills](https://github.com/K2YOUNG/k2young-skills)를 보세요.
+
 ## Use
 
 In Claude Code, say: *"Move my agents into Herdr"* (or run `/herdr-migrate:herdr-migrate`).
