@@ -1,3 +1,12 @@
+> **이 플러그인은 이사했습니다.** 이제 [K2YOUNG/k2young-skills](https://github.com/K2YOUNG/k2young-skills/tree/main/plugins/herdr-migrate)에 다른 플러그인들과 함께 있습니다. 이 저장소는 보관(archive)되었고 더 이상 업데이트되지 않습니다.
+>
+> ```
+> claude plugin marketplace add K2YOUNG/k2young-skills
+> claude plugin install herdr-migrate@k2young      # 전부 설치하려면 all@k2young
+> ```
+>
+> 여기서 설치한 적이 있다면 먼저 예전 것을 지우세요(스킬이 두 번 로드되지 않도록): `claude plugin uninstall herdr-migrate@herdr-migrate`, `claude plugin marketplace remove herdr-migrate`.
+
 # herdr-migrate 사용 안내 (Windows)
 
 Claude Code, Codex, Antigravity(agy)를 각각 다른 창에서 쓰던 방식을 **Herdr 앱 창 하나**로 합칩니다.
